@@ -1,18 +1,20 @@
 ## Statuses
-* **Open** - 1
+* **Open** - 3
 * **Closed** - 6
 
-**Total Statuses:** 7
+**Total Statuses:** 9
 
 ## Assignments
 * **DDieterich** - 7
+* **(null A)** - 2
 
-**Total Assignments:** 7
+**Total Assignments:** 9
 
 ## Milestones
 * **Initial** - 7
+* **(null M)** - 2
 
-**Total Milestones:** 7
+**Total Milestones:** 9
 
 ## Labels
 
@@ -22,9 +24,11 @@
 
 Page Name         | Last Modified | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|---------------|----------------|-----------|-----|-----|-----------|-------
+[Z0009.md](Z0009) | 20220708 2250 | (null A)       | (null M)  |     |     |           | Confirm Conversion of Multiple Labels in GitHub
+[Z0008.md](Z0008) | 20220708 2249 | (null A)       | (null M)  |     |     |           | Confirm Conversion of Multiple Assignees in GitHub
 [Z0004.md](Z0004) | 20220708 2215 | DDieterich     | Initial   |     |     |           | Testing on Other Repositories
 
-**Total Open Issues:** 1
+**Total Open Issues:** 3
 
 ## Closed Issues
 
@@ -40,5 +44,5 @@ Page Name         | Last Modified | Assigned       | Milestone | Est | Pct | Lab
 **Total Closed Issues:** 6
 
 
-**Grand Total Issues:** 7
+**Grand Total Issues:** 9
 
