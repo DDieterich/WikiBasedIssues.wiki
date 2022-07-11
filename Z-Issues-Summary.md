@@ -5,8 +5,7 @@
 **Total Statuses:** 10
 
 ## Assignments
-* **DDieterich** - 9
-* **DDieteerich** - 1
+* **DDieterich** - 10
 
 **Total Assignments:** 10
 
@@ -31,7 +30,7 @@ Page Name         | Last Modified     | Assigned       | Milestone | Est | Pct |
 
 Page Name         | Last Modified     | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|-------------------|----------------|-----------|-----|-----|-----------|-------
-[Z0010.md](Z0010) | 20220708 2351 CDT | DDieteerich    | Initial   |     |     |           | Timezone Missing from Last Modified Date/Time
+[Z0010.md](Z0010) | 20220711 1117 CDT | DDieterich     | Initial   |     |     |           | Timezone Missing from Last Modified Date/Time
 [Z0009.md](Z0009) | 20220709 1452 CDT | DDieterich     | Initial   |     |     |           | Confirm Conversion of Multiple Labels in GitHub
 [Z0008.md](Z0008) | 20220711 1048 CDT | DDieterich     | Initial   |     |     |           | Confirm Conversion of Multiple Assignees in GitHub
 [Z0007.md](Z0007) | 20220708 2237 CDT | DDieterich     | Initial   |     |     |           | Setup Pre-Commit Trigger on Wiki Repository
