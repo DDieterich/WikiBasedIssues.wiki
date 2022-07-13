@@ -1,6 +1,5 @@
 ## Statuses
-* **Open** - 1
-* **Closed** - 9
+* **Closed** - 10
 
 **Total Statuses:** 10
 
@@ -19,14 +18,6 @@
 
 **Total Labels:** 10
 
-## Open Issues
-
-Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
-------------------|----------------|-----------|-----|-----|-----------|-------
-[Z0004.md](Z0004) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Testing on Other Repositories
-
-**Total Open Issues:** 1
-
 ## Closed Issues
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
@@ -37,11 +28,12 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 [Z0007.md](Z0007) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Setup Pre-Commit Trigger on Wiki Repository
 [Z0006.md](Z0006) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Create Example Status Description Wiki Page
 [Z0005.md](Z0005) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Place Comments and Events in Cronological Order
+[Z0004.md](Z0004) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Testing on Other Repositories
 [Z0003.md](Z0003) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Convert to SubModule
 [Z0002.md](Z0002) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Group Issue List by Issue Status
 [Z0001.md](Z0001) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Create Repository for Wiki Based Issues
 
-**Total Closed Issues:** 9
+**Total Closed Issues:** 10
 
 
 **Grand Total Issues:** 10
