@@ -1,27 +1,28 @@
 ## Statuses
-* **Closed** - 11
+* **Closed** - 12
 
-**Total Statuses:** 11
+**Total Statuses:** 12
 
 ## Assignments
-* **DDieterich** - 11
+* **DDieterich** - 12
 
-**Total Assignments:** 11
+**Total Assignments:** 12
 
 ## Milestones
-* **Initial** - 11
+* **Initial** - 12
 
-**Total Milestones:** 11
+**Total Milestones:** 12
 
 ## Labels
-* **(null L)** - 11
+* **(null L)** - 12
 
-**Total Labels:** 11
+**Total Labels:** 12
 
 ## Closed Issues
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0012.md](Z0012) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Change Issue Attributes to Upper Case in Summary Report
 [Z0011.md](Z0011) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Last Modified Column Incorrect in Issues Summary Report
 [Z0010.md](Z0010) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Timezone Missing from Last Modified Date/Time
 [Z0009.md](Z0009) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Confirm Conversion of Multiple Labels in GitHub
@@ -31,14 +32,14 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 [Z0005.md](Z0005) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Place Comments and Events in Cronological Order
 [Z0004.md](Z0004) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Testing on Other Repositories
 [Z0003.md](Z0003) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Convert to SubModule
-[Z0002.md](Z0002) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Group Issue List by Issue Status
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0002.md](Z0002) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Group Issue List by Issue Status
 [Z0001.md](Z0001) | DDieterich     | Initial   | 0E  | 0P  | (null L)  | Create Repository for Wiki Based Issues
 
-**Total Closed Issues:** 11
+**Total Closed Issues:** 12
 
 
-**Grand Total Issues:** 11
+**Grand Total Issues:** 12
 
