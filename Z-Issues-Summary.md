@@ -1,5 +1,5 @@
 ## Statuses
-* **CLOSED** - 12
+* **[CLOSED](Z-Issues-Summary#CLOSED-issues)** - 12
 
 **Total Statuses:** 12
 
