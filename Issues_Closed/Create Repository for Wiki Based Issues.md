@@ -1,6 +1,6 @@
-Issue     | Create Repository for Wiki Based Issues
+Attribute | Value
 ----------|----------
-Status    | Closed
+Priority  | 1
 Assigned  | DDieterich
 Milestone | Initial
 Est Hrs   | 

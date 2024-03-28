@@ -5,4 +5,6 @@ Welcome to the WikiBasedIssues wiki!
 * [Issues Summary](Z-Issues-Summary)
 * [New Issue Template](Z-Issue-Template)
 
+[Issues_Closed/Create Repository for Wiki Based Issues]
+
 **Note:** *GitHub Issues have been disabled.  Issues are now tracked in GitHub Wiki*
