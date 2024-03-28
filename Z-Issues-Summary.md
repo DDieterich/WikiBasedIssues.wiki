@@ -1,22 +1,32 @@
 ## Statuses
+* **[OPEN](Z-Issues-Summary#OPEN-issues)** - 1
 * **[CLOSED](Z-Issues-Summary#CLOSED-issues)** - 13
 
-**Total Statuses:** 13
+**Total Statuses:** 14
 
 ## Assignments
-* **DDIETERICH** - 13
+* **DDIETERICH** - 14
 
-**Total Assignments:** 13
+**Total Assignments:** 14
 
 ## Milestones
 * **INITIAL** - 13
+* **(null M)** - 1
 
-**Total Milestones:** 13
+**Total Milestones:** 14
 
 ## Labels
-* **(null L)** - 13
+* **(null L)** - 14
 
-**Total Labels:** 13
+**Total Labels:** 14
+
+## OPEN Issues
+
+Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
+------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0014.md](Z0014) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Move Statuses to Folders
+
+**Total OPEN Issues:** 1
 
 ## CLOSED Issues
 
@@ -42,5 +52,5 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 **Total CLOSED Issues:** 13
 
 
-**Grand Total Issues:** 13
+**Grand Total Issues:** 14
 
